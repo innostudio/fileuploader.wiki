@@ -20,3 +20,30 @@
 - Improved onListInput callback (now you don't need to create the list, it comes as a function property. Return the list to get the changes)
 - updateFileList in Api functions (trigger file list updating)
 - uploadStart in Api functions (trigger file uploading for all files synchron/asynchron)
+
+### v1.2
+- Added Popup feature. Now you can open a popup for each item.
+  - Popup preview for photo, video and audio files
+  - `thumbnails.item` and `thumbnails.item2` the line was changed to `<div class="column-thumbnail">${image}<span class="fileuploader-action-popup"></span></div>`
+  - added `thumbnails.popup` option
+  - added `thumbnails._selectors.popup` and `thumbnails._selectors.popup_open` option
+  - `item.popup.open` method is available. After calling this function, the below values are available:
+  - `item.popup.html` - Popup HTML element
+  - `item.popup.close()` - Popup close method
+- Added Reader feature. Now you can read each type of file
+  - `item.reader.read(callback)` method is now available. After calling this function, the below values are available:
+  - `iteam.reader.node` - img, video and audio HTML node
+  - `item.reader.src` - file reader result
+  - `item.reader.duration` - video and audio duration
+  - `item.reader.duration2` - video and audio formatted duration
+  - `item.reader.width` - img and video width
+  - `item.reader.height` - img and video height
+  - `item.reader.frame` - video thumbnail
+- Improved captions for multilangual templates.
+  - added `captions.close`
+  - added `captions.download`
+  - added `captions.remove` 
+- The `thumbnails.item` and `thumbnails.item2` were some words like Download and Remove replaced with `${captions.download}` and `${captions.remove}`
+- Classname `fileupload-no-thumbnail` was renamed to `fileuploader-no-thumbnail`
+- Item thumbnail (canvas or img) are now aligned to the center of parent
+- Improvements and fixes
