@@ -22,7 +22,7 @@
 - uploadStart in Api functions (trigger file uploading for all files synchron/asynchron)
 
 ### v1.2
-- Added Popup feature. Now you can open a popup for each item.
+- Added Popup feature. Now you can open a popup for each item (click on the thumbnail).
   - Popup preview for photo, video and audio files
   - `thumbnails.item` and `thumbnails.item2` the line was changed to `<div class="column-thumbnail">${image}<span class="fileuploader-action-popup"></span></div>`
   - added `thumbnails.popup` option
