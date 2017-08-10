@@ -46,4 +46,5 @@
 - The `thumbnails.item` and `thumbnails.item2` were some words like Download and Remove replaced with `${captions.download}` and `${captions.remove}`
 - Classname `fileupload-no-thumbnail` was renamed to `fileuploader-no-thumbnail`
 - Item thumbnail (canvas or img) are now aligned to the center of parent
+- Improved Ajax progress handling. Now the progressbar will stay to 99% until the success callback will come.
 - Improvements and fixes
