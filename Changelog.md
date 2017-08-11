@@ -27,11 +27,11 @@
   - `thumbnails.item` and `thumbnails.item2` the line was changed to `<div class="column-thumbnail">${image}<span class="fileuploader-action-popup"></span></div>`
   - added `thumbnails.popup` option
   - added `thumbnails._selectors.popup` and `thumbnails._selectors.popup_open` option
-  - `item.popup.open` method is available. After calling this function, the below values are available:
+  - `item.popup.open` method is available. After calling this function, the following values are available:
   - `item.popup.html` - Popup HTML element
   - `item.popup.close()` - Popup close method
 - Added Reader feature. Now you can read each type of file
-  - `item.reader.read(callback)` method is now available. After calling this function, the below values are available:
+  - `item.reader.read(callback)` method is now available. After calling this function, the following values are available:
   - `iteam.reader.node` - img, video and audio HTML node
   - `item.reader.src` - file reader result
   - `item.reader.duration` - video and audio duration
