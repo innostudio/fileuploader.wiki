@@ -47,4 +47,5 @@
 - Classname `fileupload-no-thumbnail` was renamed to `fileuploader-no-thumbnail`
 - Item thumbnail (canvas or img) are now aligned to the center of parent
 - Improved Ajax progress handling. Now the progressbar will stay to 99% until the success callback will come.
+- `item.renderImage(src)` - now you can send a custom image src to render the thumbnail image
 - Improvements and fixes
