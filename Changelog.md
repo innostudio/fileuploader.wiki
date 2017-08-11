@@ -48,4 +48,5 @@
 - Item thumbnail (canvas or img) are now aligned to the center of parent
 - Improved Ajax progress handling. Now the progressbar will stay to 99% until the success callback will come.
 - `item.renderImage(src)` - now you can send a custom image src to render the thumbnail
+- Fixed iPhone issue: "File with the name image.jpg is already selected."
 - Improvements and fixes
